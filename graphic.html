@@ -1,3 +1,5 @@
+---
+---
 <!doctype html>
 <html lang="en">
 <head>
@@ -34,208 +36,39 @@
 		<div class="graphicPost" style="grid-template-columns: 1fr;">
 			<a class="sectionElement" href="https://photos.mileshowley.com" target="_blank"><h2>Click here to see some things I pointed my camera at.</h2></a>
 		</div>
-		<!-- Watcher -->
-		<div class="graphicPost">
-			<div>
-				<h2 class="sectionHeading" style="font-style: italic;">The Watcher</h2>
-				<p class="sectionElement">Illustration of a mysterious creature.<br>Digital paint on photograph.<br>Made in Procreate. <br>2023</p>
-			</div>
-			<div class="sectionElement">
-				<div class="pswp-gallery" id="card-gallery">
-					<a style="grid-column: span 2;"
-						href="/images/watcher.jpg"
-						data-pswp-width="4000"
-						data-pswp-height="5176">
-						<img style="max-width: 100%;" src="/images/watcherThumb.jpg" alt="">
-					</a>
-				</div>
-			</div>
-		</div>
-		<!-- Beacon -->
-		<div class="graphicPost">
-			<div class="sectionElement">
-				<div class="pswp-gallery" id="card-gallery">
-					<a style="grid-column: span 2; justify-content: flex-end;"
-						href="/images/beacon.jpeg"
-						data-pswp-width="2048"
-						data-pswp-height="2048">
-						<img style="max-width: 100%;" src="/images/beaconThumb.png" alt="">
-					</a>
-				</div>
-			</div>
-			<div>
-				<h2 class="sectionHeading" style="font-style: italic;">The Beacon</h2>
-				<p class="sectionElement">A digital painting of a mysterious wintery landscape.<br>Made in Procreate. <br>2023</p>
-			</div>
-		</div>
-		<!-- Mechabotanica -->
-		<div class="graphicPost">
-			<div>
-				<h2 class="sectionHeading" style="font-style: italic;">Mechabotanica</h2>
-				<p class="sectionElement">UI asset concepts for a plant-versus-machine-themed tower defense game<br>Made in Illustrator. <br>2021</p>
-			</div>
-			<div class="sectionElement">
-				<div class="pswp-gallery" id="card-gallery">
-					<a style="grid-column: span 2;"
-						href="/images/PlantAssets.png"
-						data-pswp-width="5334"
-						data-pswp-height="3000">
-						<img style="max-width: 100%;" src="/images/PlantAssetsThumb.png" alt="">
-					</a>
-				</div>
-			</div>
-		</div>
-		<!-- Windmill -->
-		<div class="graphicPost">
-			<div class="sectionElement">
-				<div class="pswp-gallery" id="card-gallery">
-					<a style="grid-column: span 2; justify-content: flex-end;"
-						href="/images/Windmill.png"
-						data-pswp-width="2048"
-						data-pswp-height="2048">
-						<img style="max-width: 100%;" src="/images/WindmillThumb.png" alt="">
-					</a>
-				</div>
-			</div>
-			<div>
-				<h2 class="sectionHeading" style="font-style: italic;">Windmill</h2>
-				<p class="sectionElement">An atmospheric illustration of a windmill.<br>Made in Procreate. <br>2022</p>
-			</div>
-		</div>
-		<!-- Lighthouse -->
-		<div class="graphicPost">
-			<div>
-				<h2 class="sectionHeading" style="font-style: italic;">Lighthouse</h2>
-				<p class="sectionElement">An atmospheric illustration of a lighthouse.<br>Made in Procreate. <br>2022</p>
-			</div>
-			<div class="sectionElement">
-				<div class="pswp-gallery" id="card-gallery">
-					<a style="grid-column: span 2; justify-content: flex-end;"
-						href="/images/Lighthouse.png"
-						data-pswp-width="1829"
-						data-pswp-height="1644">
-						<img style="max-width: 100%;" src="/images/LighthouseThumb.png" alt="">
-					</a>
-				</div>
-			</div>
-		</div>
-		<!-- Hawk -->
-		<div class="graphicPost">
-			<div class="sectionElement">
-				<div class="pswp-gallery" id="card-gallery">
-					<a style="grid-column: span 2"
-						href="/images/hawk.png"
-						data-pswp-width="3000"
-						data-pswp-height="2000">
-						<img style="max-width: 100%;" src="/images/hawkThumb.png" alt="">
-					</a>
-				</div>
-			</div>
-			<div>
-				<h2 class="sectionHeading" style="font-style: italic;">Fast Food</h2>
-				<p class="sectionElement">A low-poly hawk and its prey.<br>Made in Blender. <br>2022</p>
-			</div>
-		</div>
-		<!-- Season Cards -->
-		<p class="bodySection">A concept for a set of nature-themed playing cards where the four suits are used to represent the four seasons. <br>Made in Procreate. <br>2021</p>
+		{%- for g in site.data.graphics %}
+		<!-- {{ g.title | default: "Untitled" }} -->
+		{%- assign count = g.images | size %}
+		{%- if count > 1 %}
+		<p class="bodySection">{% if g.title and g.title != "" %}<em>{{ g.title }}</em><br>{% endif %}{{ g.description | strip | newline_to_br }}</p>
 		<div class="pswp-gallery seasons" id="card-gallery">
-			<a
-				href="/images/cards/Card-1.png"
-				data-pswp-width="1705"
-				data-pswp-height="2388">
-				<img src="/images/cards/Card-1-Thumb.jpg" alt="">
+			{%- for i in g.images %}
+			<a href="{{ i.image }}"{% if i.width %} data-pswp-width="{{ i.width }}" data-pswp-height="{{ i.height }}"{% endif %}>
+				<img src="{{ i.thumbnail | default: i.image }}" alt="{{ i.alt | escape }}">
 			</a>
-			<a
-				href="/images/cards/Card-2.png"
-				data-pswp-width="1705"
-				data-pswp-height="2388">
-				<img src="/images/cards/Card-2-Thumb.jpg" alt="">
-			</a>
-			<a
-				href="/images/cards/Card-3.png"
-				data-pswp-width="1705"
-				data-pswp-height="2388">
-				<img src="/images/cards/Card-3-Thumb.jpg" alt="">
-			</a>
-			<a
-				href="/images/cards/Card-4.png"
-				data-pswp-width="1705"
-				data-pswp-height="2388">
-				<img src="/images/cards/Card-4-Thumb.jpg" alt="">
-			</a>
-			<a
-				href="/images/cards/Card-5.png"
-				data-pswp-width="1705"
-				data-pswp-height="2388">
-				<img src="/images/cards/Card-5-Thumb.jpg" alt="">
-			</a>
-			<a
-				href="/images/cards/Card-6.png"
-				data-pswp-width="1705"
-				data-pswp-height="2388">
-				<img src="/images/cards/Card-6-Thumb.jpg" alt="">
-			</a>
-			<a
-				href="/images/cards/Card-7.png"
-				data-pswp-width="1705"
-				data-pswp-height="2388">
-				<img src="/images/cards/Card-7-Thumb.jpg" alt="">
-			</a>
-			<a
-				href="/images/cards/Card-8.png"
-				data-pswp-width="1705"
-				data-pswp-height="2388">
-				<img src="/images/cards/Card-8-Thumb.jpg" alt="">
-				<a
-					href="/images/cards/Card-9.png"
-					data-pswp-width="1705"
-					data-pswp-height="2388">
-					<img src="/images/cards/Card-9-Thumb.jpg" alt="">
-				</a>
-				<a
-					href="/images/cards/Card-10.png"
-					data-pswp-width="1705"
-					data-pswp-height="2388">
-					<img src="/images/cards/Card-10-Thumb.jpg" alt="">
-				</a>
-				<a
-					href="/images/cards/Card-11.png"
-					data-pswp-width="1705"
-					data-pswp-height="2388">
-					<img src="/images/cards/Card-11-Thumb.jpg" alt="">
-				</a>
-				<a
-					href="/images/cards/Card-12.png"
-					data-pswp-width="1705"
-					data-pswp-height="2388">
-					<img src="/images/cards/Card-12-Thumb.jpg" alt="">
-				</a>
-				<a
-					href="/images/cards/Card-13.png"
-					data-pswp-width="1705"
-					data-pswp-height="2388">
-					<img src="/images/cards/Card-13-Thumb.jpg" alt="">
-				</a>
-				<a
-					href="/images/cards/Card-14.png"
-					data-pswp-width="1705"
-					data-pswp-height="2388">
-					<img src="/images/cards/Card-14-Thumb.jpg" alt="">
-				</a>
-				<a
-					href="/images/cards/Card-15.png"
-					data-pswp-width="1705"
-					data-pswp-height="2388">
-					<img src="/images/cards/Card-15-Thumb.jpg" alt="">
-				</a>
-				<a
-					href="/images/cards/Card-16.png"
-					data-pswp-width="1705"
-					data-pswp-height="2388">
-					<img src="/images/cards/Card-16-Thumb.jpg" alt="">
-				</a>
-			</a>
+			{%- endfor %}
 		</div>
+		{%- else %}
+		{%- assign i = g.images | first %}
+		{%- capture text %}
+			<div>
+				<h2 class="sectionHeading" style="font-style: italic;">{{ g.title }}</h2>
+				<p class="sectionElement">{{ g.description | strip | newline_to_br }}</p>
+			</div>{% endcapture %}
+		{%- capture pic %}
+			<div class="sectionElement">
+				<div class="pswp-gallery" id="card-gallery">
+					<a style="grid-column: span 2;" href="{{ i.image }}"{% if i.width %} data-pswp-width="{{ i.width }}" data-pswp-height="{{ i.height }}"{% endif %}>
+						<img style="max-width: 100%;" src="{{ i.thumbnail | default: i.image }}" alt="{{ i.alt | escape }}">
+					</a>
+				</div>
+			</div>{% endcapture %}
+		{%- assign odd = forloop.index | modulo: 2 %}
+		<div class="graphicPost">
+			{%- if odd == 1 %}{{ text }}{{ pic }}{% else %}{{ pic }}{{ text }}{% endif %}
+		</div>
+		{%- endif %}
+		{%- endfor %}
 	</main>
 	<footer>
 		<p id="copy">Copyright <i class="fa-regular fa-copyright"></i> 2023 Miles Howley </p>
@@ -247,6 +80,17 @@
 			gallery: '#card-gallery',
 			children: 'a',
 			pswpModule: () => import('/js/photoswipe.esm.js'),
+		});
+		// New uploads may not list their size: work it out from the thumbnail's shape.
+		lightbox.addFilter('itemData', (itemData) => {
+			if (!itemData.width && itemData.element) {
+				const img = itemData.element.querySelector('img');
+				if (img && img.naturalWidth) {
+					itemData.width = Math.max(img.naturalWidth, 2400);
+					itemData.height = Math.round(itemData.width * img.naturalHeight / img.naturalWidth);
+				}
+			}
+			return itemData;
 		});
 		lightbox.init();
 	</script>

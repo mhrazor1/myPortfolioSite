@@ -1,0 +1,132 @@
+# Graphic page posts. One image = side-by-side post; several images = card grid.
+- title: The Watcher
+  description: |-
+    Illustration of a mysterious creature.
+    Digital paint on photograph.
+    Made in Procreate.
+    2023
+  images:
+  - image: /images/watcher.jpg
+    thumbnail: /images/watcherThumb.jpg
+    width: 4000
+    height: 5176
+- title: The Beacon
+  description: |-
+    A digital painting of a mysterious wintery landscape.
+    Made in Procreate.
+    2023
+  images:
+  - image: /images/beacon.jpeg
+    thumbnail: /images/beaconThumb.png
+    width: 2048
+    height: 2048
+- title: Mechabotanica
+  description: |-
+    UI asset concepts for a plant-versus-machine-themed tower defense game
+    Made in Illustrator.
+    2021
+  images:
+  - image: /images/PlantAssets.png
+    thumbnail: /images/PlantAssetsThumb.png
+    width: 5334
+    height: 3000
+- title: Windmill
+  description: |-
+    An atmospheric illustration of a windmill.
+    Made in Procreate.
+    2022
+  images:
+  - image: /images/Windmill.png
+    thumbnail: /images/WindmillThumb.png
+    width: 2048
+    height: 2048
+- title: Lighthouse
+  description: |-
+    An atmospheric illustration of a lighthouse.
+    Made in Procreate.
+    2022
+  images:
+  - image: /images/Lighthouse.png
+    thumbnail: /images/LighthouseThumb.png
+    width: 1829
+    height: 1644
+- title: Fast Food
+  description: |-
+    A low-poly hawk and its prey.
+    Made in Blender.
+    2022
+  images:
+  - image: /images/hawk.png
+    thumbnail: /images/hawkThumb.png
+    width: 3000
+    height: 2000
+- title: ''
+  description: |-
+    A concept for a set of nature-themed playing cards where the four suits are used to represent the four seasons.
+    Made in Procreate.
+    2021
+  images:
+  - image: /images/cards/Card-1.png
+    thumbnail: /images/cards/Card-1-Thumb.jpg
+    width: 1705
+    height: 2388
+  - image: /images/cards/Card-2.png
+    thumbnail: /images/cards/Card-2-Thumb.jpg
+    width: 1705
+    height: 2388
+  - image: /images/cards/Card-3.png
+    thumbnail: /images/cards/Card-3-Thumb.jpg
+    width: 1705
+    height: 2388
+  - image: /images/cards/Card-4.png
+    thumbnail: /images/cards/Card-4-Thumb.jpg
+    width: 1705
+    height: 2388
+  - image: /images/cards/Card-5.png
+    thumbnail: /images/cards/Card-5-Thumb.jpg
+    width: 1705
+    height: 2388
+  - image: /images/cards/Card-6.png
+    thumbnail: /images/cards/Card-6-Thumb.jpg
+    width: 1705
+    height: 2388
+  - image: /images/cards/Card-7.png
+    thumbnail: /images/cards/Card-7-Thumb.jpg
+    width: 1705
+    height: 2388
+  - image: /images/cards/Card-8.png
+    thumbnail: /images/cards/Card-8-Thumb.jpg
+    width: 1705
+    height: 2388
+  - image: /images/cards/Card-9.png
+    thumbnail: /images/cards/Card-9-Thumb.jpg
+    width: 1705
+    height: 2388
+  - image: /images/cards/Card-10.png
+    thumbnail: /images/cards/Card-10-Thumb.jpg
+    width: 1705
+    height: 2388
+  - image: /images/cards/Card-11.png
+    thumbnail: /images/cards/Card-11-Thumb.jpg
+    width: 1705
+    height: 2388
+  - image: /images/cards/Card-12.png
+    thumbnail: /images/cards/Card-12-Thumb.jpg
+    width: 1705
+    height: 2388
+  - image: /images/cards/Card-13.png
+    thumbnail: /images/cards/Card-13-Thumb.jpg
+    width: 1705
+    height: 2388
+  - image: /images/cards/Card-14.png
+    thumbnail: /images/cards/Card-14-Thumb.jpg
+    width: 1705
+    height: 2388
+  - image: /images/cards/Card-15.png
+    thumbnail: /images/cards/Card-15-Thumb.jpg
+    width: 1705
+    height: 2388
+  - image: /images/cards/Card-16.png
+    thumbnail: /images/cards/Card-16-Thumb.jpg
+    width: 1705
+    height: 2388
