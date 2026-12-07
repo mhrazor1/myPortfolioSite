@@ -51,7 +51,7 @@
 					<h3 class="sectionHeading" style="padding-top: 0px;">{{ p.title }}</h3>
 					<p class="sectionElement">{{ p.caption }}</p>
 					<a href="{{ p.image }}"{% if p.width %} data-pswp-width="{{ p.width }}" data-pswp-height="{{ p.height }}"{% endif %}>
-						<img class="photoThumb" src="{{ thumb }}" alt="{{ p.alt | escape }}">
+						<img class="photoThumb" style="max-width: 100%; height: auto;" src="{{ thumb }}" alt="{{ p.alt | escape }}">
 					</a>
 				</div>
 			</div>
@@ -62,7 +62,7 @@
 					{%- if odd == 1 %}
 					<div class="sectionElement" style="margin-bottom: 0px;">
 						<a href="{{ p.image }}"{% if p.width %} data-pswp-width="{{ p.width }}" data-pswp-height="{{ p.height }}"{% endif %}>
-							<img class="photoThumb" src="{{ thumb }}" alt="{{ p.alt | escape }}">
+							<img class="photoThumb" style="max-width: 100%; height: auto;" src="{{ thumb }}" alt="{{ p.alt | escape }}">
 						</a>
 						<h3 class="sectionHeading">{{ p.title }}</h3>
 						<p class="sectionElement" style="margin-bottom: 0%;">{{ p.caption }}</p>
@@ -72,7 +72,7 @@
 						<h3 class="sectionHeading" style="padding-top: 0px;">{{ p.title }}</h3>
 						<p class="sectionElement">{{ p.caption }}</p>
 						<a href="{{ p.image }}"{% if p.width %} data-pswp-width="{{ p.width }}" data-pswp-height="{{ p.height }}"{% endif %}>
-							<img class="photoThumb" src="{{ thumb }}" alt="{{ p.alt | escape }}">
+							<img class="photoThumb" style="max-width: 100%; height: auto;" src="{{ thumb }}" alt="{{ p.alt | escape }}">
 						</a>
 					</div>
 					{%- endif %}
