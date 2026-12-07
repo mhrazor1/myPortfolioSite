@@ -1,0 +1,169 @@
+# Pages CMS setup (https://app.pagescms.org). It edits the files in _data/,
+# and the pages (index, graphic, audio, video) display them in the site's design.
+
+media:
+  - name: images
+    label: Images
+    input: images
+    output: /images
+    categories: [image]
+    rename: safe
+    maxsize: 20MB
+  - name: audio
+    label: Audio
+    input: audio
+    output: /audio
+    categories: [audio]
+    rename: safe
+    maxsize: 20MB
+  - name: video
+    label: Video
+    input: video
+    output: /video
+    categories: [video]
+    rename: safe
+    maxsize: 20MB
+
+content:
+  - name: photos
+    label: Home photos
+    type: file
+    path: _data/photos.yml
+    list: true
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+        description: Shown in capitals on the home page, e.g. CRITTER ENCOUNTER.
+      - name: caption
+        label: Place and year
+        type: string
+        description: 'e.g. "Wildlife Prairie Park - 2022"'
+      - name: image
+        label: Full-size photo
+        type: image
+        required: true
+        options: { media: images }
+        description: Opens when someone clicks the photo. JPG works best.
+      - name: thumbnail
+        label: Thumbnail (optional)
+        type: image
+        options: { media: images }
+        description: A smaller copy for the grid (about 1200px wide). Leave empty to use the full-size photo.
+      - name: alt
+        label: Description for screen readers
+        type: string
+      - name: wide
+        label: Full width
+        type: boolean
+        description: Stretch across both columns, like A Pale Journey.
+      - name: width
+        label: Width in pixels (optional)
+        type: number
+        description: Leave empty and it's worked out automatically.
+      - name: height
+        label: Height in pixels (optional)
+        type: number
+
+  - name: graphics
+    label: Graphic posts
+    type: file
+    path: _data/graphics.yml
+    list: true
+    fields:
+      - name: title
+        label: Title
+        type: string
+      - name: description
+        label: Description
+        type: text
+        description: Each new line shows as a new line on the page.
+      - name: images
+        label: Images
+        type: object
+        list: true
+        description: One image makes a side-by-side post. Several images make a grid, like the season cards.
+        fields:
+          - name: image
+            label: Full-size image
+            type: image
+            required: true
+            options: { media: images }
+          - name: thumbnail
+            label: Thumbnail (optional)
+            type: image
+            options: { media: images }
+          - name: alt
+            label: Description for screen readers
+            type: string
+          - name: width
+            label: Width in pixels (optional)
+            type: number
+          - name: height
+            label: Height in pixels (optional)
+            type: number
+
+  - name: audio
+    label: Audio posts
+    type: file
+    path: _data/audio.yml
+    list: true
+    fields:
+      - name: title
+        label: Title
+        type: string
+      - name: description
+        label: Description
+        type: text
+        description: Each new line shows as a new line on the page.
+      - name: audio
+        label: Audio file
+        type: file
+        options: { media: audio }
+        description: MP3 recommended. The upload limit is 20 MB.
+      - name: youtube
+        label: YouTube link
+        type: string
+        description: Paste any YouTube link to embed the video in this post.
+      - name: link_url
+        label: Link address
+        type: string
+      - name: link_text
+        label: Link text
+        type: string
+        description: Defaults to "Download Here".
+      - name: extra_text
+        label: Extra note
+        type: string
+        description: 'A line shown under the post, e.g. "The original version by black midi:"'
+      - name: extra_youtube
+        label: Extra YouTube link
+        type: string
+
+  - name: videos
+    label: Video posts
+    type: file
+    path: _data/videos.yml
+    list: true
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: italic
+        label: Italic title
+        type: boolean
+      - name: description
+        label: Description
+        type: text
+        description: Each new line shows as a new line on the page.
+      - name: youtube
+        label: YouTube link
+        type: string
+        description: Paste any YouTube link. Best for longer videos.
+      - name: video
+        label: Video file (instead of YouTube)
+        type: file
+        options: { media: video }
+        description: Short MP4 clips only; the upload limit is 20 MB.

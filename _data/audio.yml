@@ -1,0 +1,46 @@
+# Audio page posts, top to bottom.
+- title: Last Dance
+  description: |-
+    Atmospheric track composed in Logic Pro
+    Headphones recommended.
+    2023
+  audio: /audio/Last Dance.wav
+- title: Music Generator
+  description: |-
+    An app that algorithmically generates music. Made using Unreal's Metasounds plugin
+    2022
+  link_url: https://drive.google.com/drive/folders/1smcMOPq7CE-aTTSGAgfW3qfq5NJ1XfFW?usp=sharing
+  link_text: Download Here
+- title: Long Day
+  description: |-
+    A slice of life created using only sound effects.
+    Headphones recommended.
+    2021
+  audio: /audio/SFXNar.wav
+- title: Long Night
+  description: |-
+    A slice of life created using sound effects with dialogue.
+    Headphones recommended.
+    2021
+  audio: /audio/AudioStory.wav
+- title: Ratatouille Sound Replacement
+  description: |-
+    A scene from Ratatouille where I have stripped the original audio and redone it myself.
+    Music from bensound.com
+    Headphones recommended.
+    2021
+  youtube: https://www.youtube.com/watch?v=LB8LNiSqtLw
+- title: Drift
+  description: |-
+    A short song composed in GarageBand.
+    Headphones recommended.
+    2021
+  audio: /audio/drift.wav
+- title: ''
+  description: |-
+    An edited version of black midi's "Western", meant to retain the defining elements of the song while shortening it to 2 minutes from 8.
+    Headphones recommended.
+    2021
+  audio: /audio/WesternShortened.wav
+  extra_text: 'The original version by black midi:'
+  extra_youtube: https://www.youtube.com/watch?v=OYMTZ5fcSZE

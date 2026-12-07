@@ -1,0 +1,40 @@
+# Video page posts, top to bottom.
+- title: Forest Contraption
+  italic: true
+  description: |-
+    A looping animation made in Blender.
+    2022
+  video: /video/contraptionOptimized.mp4
+- title: FLiteOS
+  italic: false
+  description: |-
+    A short video demonstrating basic text animation in Adobe After Effects
+    2020
+  youtube: https://www.youtube.com/watch?v=vRgApFpp3iA
+- title: Controller Review
+  italic: false
+  description: |-
+    A review of the PowerA Wireless Gamecube-Style Controller with motion-tracked graphics.
+    Music by me.
+    2020
+  youtube: https://www.youtube.com/watch?v=4vTr8ZnSpxs
+- title: Interview with a Dungeon Master
+  italic: true
+  description: |-
+    An eight minute interview with Welby Matthews, a Dungeons & Dragons enthusiast and close friend.
+    Music from bensound.com
+    2020
+  youtube: https://www.youtube.com/watch?v=XE3gLgAmpRs
+- title: How To Play a Record
+  italic: true
+  description: |-
+    A short instructional video with fun graphics.
+    Music from bensound.com
+    2020
+  youtube: https://www.youtube.com/watch?v=vE6GC-WTe-k
+- title: Coffee Clone
+  italic: true
+  description: |-
+    A short video demonstrating rotoscoping in After Effects to create a clone of myself.
+    2020
+  youtube: https://www.youtube.com/watch?v=YLsZUua-rO8
