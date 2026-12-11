@@ -1,5 +1,5 @@
 # Pages CMS setup (https://app.pagescms.org). It edits the files in _data/,
-# and the pages (index, graphic, audio, video) display them in the site's design.
+# and the pages (index, photography, graphic, audio, video) display them in the site's design.
 
 media:
   - name: images
@@ -58,6 +58,47 @@ content:
         label: Full width
         type: boolean
         description: Stretch across both columns, like A Pale Journey.
+      - name: width
+        label: Width in pixels (optional)
+        type: number
+        description: Leave empty and it's worked out automatically.
+      - name: height
+        label: Height in pixels (optional)
+        type: number
+
+  - name: photography
+    label: Photography page
+    type: file
+    path: _data/photography.yml
+    list: true
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+        description: Shown in capitals under the photo, e.g. CRITTER ENCOUNTER.
+      - name: caption
+        label: Place and year
+        type: string
+        description: 'e.g. "Wildlife Prairie Park - 2022"'
+      - name: image
+        label: Full-size photo
+        type: image
+        required: true
+        options: { media: images }
+        description: Opens when someone clicks the photo. JPG works best.
+      - name: thumbnail
+        label: Thumbnail (optional)
+        type: image
+        options: { media: images }
+        description: A smaller copy for the grid (about 1200px wide). Leave empty to use the full-size photo.
+      - name: alt
+        label: Description for screen readers
+        type: string
+      - name: wide
+        label: Full width
+        type: boolean
+        description: Stretch across the whole row, like A Pale Journey.
       - name: width
         label: Width in pixels (optional)
         type: number
