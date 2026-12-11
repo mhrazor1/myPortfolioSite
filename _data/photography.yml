@@ -1,5 +1,61 @@
 # Photography page, top to bottom. Edit with Pages CMS (Photography) or by hand.
-# Started with the photos from the home page; add, remove or reorder freely.
+# Add, remove or reorder freely. The last five are also on the home page.
+- title: SEA LIONS
+  caption: ''
+  image: /images/photography/SeaLions.jpg
+  thumbnail: /images/photography/SeaLionsThumb.jpg
+  alt: Sea lions resting on a green channel buoy in grey water
+  width: 2576
+  height: 1718
+  wide: false
+- title: MOUNTAIN FLIGHT
+  caption: ''
+  image: /images/photography/MountainFlight.jpg
+  thumbnail: /images/photography/MountainFlightThumb.jpg
+  alt: A red helicopter flying past a snowy mountainside
+  width: 2576
+  height: 1718
+  wide: false
+- title: SCARLET IBISES
+  caption: ''
+  image: /images/photography/ScarletIbises.jpg
+  thumbnail: /images/photography/ScarletIbisesThumb.jpg
+  alt: Scarlet ibises perched on bare branches, with a pale pink one in front
+  width: 1718
+  height: 2576
+  wide: false
+- title: AFTER DARK
+  caption: ''
+  image: /images/photography/AfterDark.jpg
+  thumbnail: /images/photography/AfterDarkThumb.jpg
+  alt: A person in a cap covering their face with one hand on a night street, a lit dome behind them, in black and white
+  width: 1718
+  height: 2576
+  wide: false
+- title: BUTTERFLY
+  caption: ''
+  image: /images/photography/Butterfly.jpg
+  thumbnail: /images/photography/ButterflyThumb.jpg
+  alt: A spotted butterfly resting on a dark leaf
+  width: 2576
+  height: 1718
+  wide: false
+- title: WATER LILY
+  caption: ''
+  image: /images/photography/WaterLily.jpg
+  thumbnail: /images/photography/WaterLilyThumb.jpg
+  alt: A pink water lily among lily pads, reflected in a pond
+  width: 1718
+  height: 2576
+  wide: false
+- title: CATTAILS
+  caption: ''
+  image: /images/photography/Cattails.jpg
+  thumbnail: /images/photography/CattailsThumb.jpg
+  alt: Cattails and willows at the edge of still water under a grey sky
+  width: 1718
+  height: 2576
+  wide: false
 - title: CRITTER ENCOUNTER
   caption: Wildlife Prairie Park - 2022
   image: /images/CritterEncounter.jpg
