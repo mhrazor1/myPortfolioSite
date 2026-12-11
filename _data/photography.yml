@@ -1,0 +1,42 @@
+# Photography page, top to bottom. Edit with Pages CMS (Photography) or by hand.
+# Started with the photos from the home page; add, remove or reorder freely.
+- title: CRITTER ENCOUNTER
+  caption: Wildlife Prairie Park - 2022
+  image: /images/CritterEncounter.jpg
+  thumbnail: /images/CritterEncounterThumb.png
+  alt: A snail on someone's hand
+  width: 6000
+  height: 4000
+  wide: false
+- title: THE TROOPER
+  caption: Ottawa, Illinois - 2022
+  image: /images/TheTrooperLarge.jpg
+  thumbnail: /images/TheTrooperThumb.png
+  alt: A plant growing despite harsh conditions
+  width: 5463
+  height: 3642
+  wide: false
+- title: OUT IN THE HILLS
+  caption: Near Grand Junction Colorado - 2018
+  image: /images/GrandJunction.jpg
+  thumbnail: /images/GrandJunctionThumb.png
+  alt: A rock formation near Grand Junction, Colorado
+  width: 4897
+  height: 3265
+  wide: false
+- title: LIMBER GROVE TRAIL
+  caption: Fairplay, Colorado - 2020
+  image: /images/LimberGrove.jpg
+  thumbnail: /images/LimberGroveThumb.png
+  alt: Wood Grain
+  width: 6000
+  height: 4000
+  wide: false
+- title: A PALE JOURNEY
+  caption: White Sands National Park - 2021
+  image: /images/collage.jpg
+  thumbnail: /images/collageThumb.png
+  alt: A collage of two hikers crossing the white dunes of White Sands National Park
+  width: 9000
+  height: 3300
+  wide: true

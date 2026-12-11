@@ -148,6 +148,36 @@ h3{overflow: hidden;}
     white-space: nowrap;
     font-size: .75rem;
     color: var(--main-color); }
+  /* Photography page */
+  .photoIntro{
+    margin: 0px;}
+  .photoIntroNote{
+    margin: 0px;
+    margin-top: 0.5rem;
+    font-size: 1rem;}
+  .photoGrid{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-gap: 1rem;
+    align-items: start;
+    margin-top: 1rem;
+    margin-bottom: 1rem;}
+  .photoCard{
+    margin: 0px;
+    padding: 1rem;
+    background-color: var(--main-color);}
+  .photoCard img{
+    display: block;
+    width: 100%;
+    height: auto;}
+  .photoCard .sectionHeading{
+    padding: 0px;
+    padding-top: 1rem;
+    font-size: 1.5rem;}
+  .photoCard .sectionElement{
+    padding: 0px;
+    padding-top: 0.25rem;
+    font-size: 1rem;}
   footer{
     background-color: var(--main-color);
     color: var(--bg-color);
@@ -178,6 +208,8 @@ h3{overflow: hidden;}
   .seasons{
     grid-template-columns: 1fr 1fr 1fr;}
   footer{font-size: 1.25rem;}
+  .photoGrid{grid-template-columns: 1fr 1fr;}
+  .photoWide{grid-column: 1 / -1;}
 }
 
 @media all and (min-width: 860px){
@@ -211,4 +243,5 @@ h3{overflow: hidden;}
 
 @media all and (min-width: 960px){
   nav{font-size: 3rem;}
+  .photoGrid{grid-template-columns: 1fr 1fr 1fr;}
 }
