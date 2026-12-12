@@ -43,7 +43,7 @@
 		<div class="pswp-gallery photoGrid" id="photo-gallery">
 			{%- for p in site.data.photography %}
 			<!-- {{ p.title }} -->
-			<figure class="photoCard{% if p.wide %} photoWide{% endif %}">
+			<figure class="photoCard"{% if p.width and p.height %} style="--ratio: {{ p.width | times: 1.0 | divided_by: p.height | round: 4 }}"{% endif %}>
 				<a href="{{ p.image }}"{% if p.width %} data-pswp-width="{{ p.width }}" data-pswp-height="{{ p.height }}"{% endif %}>
 					<img class="photoThumb" loading="lazy" src="{{ p.thumbnail | default: p.image }}" alt="{{ p.alt | escape }}"{% if p.width %} width="{{ p.width }}" height="{{ p.height }}"{% endif %}>
 				</a>

@@ -95,16 +95,12 @@ content:
       - name: alt
         label: Description for screen readers
         type: string
-      - name: wide
-        label: Full width
-        type: boolean
-        description: Stretch across the whole row, like A Pale Journey.
       - name: width
-        label: Width in pixels (optional)
+        label: Width in pixels
         type: number
-        description: Leave empty and it's worked out automatically.
+        description: With the height, this sets the photo's shape on the page. If left empty, the grid treats it as a landscape photo.
       - name: height
-        label: Height in pixels (optional)
+        label: Height in pixels
         type: number
 
   - name: graphics
