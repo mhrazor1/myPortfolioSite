@@ -263,5 +263,5 @@ h3{overflow: hidden;}
 
 @media all and (min-width: 960px){
   nav{font-size: 3rem;}
-  .photoGrid{--photoRow: calc(0.17 * min(100vw - 2rem, 1200px));}
+  .photoGrid{--photoRow: calc(0.22 * min(100vw - 2rem, 1200px));}
 }
