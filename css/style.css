@@ -159,7 +159,8 @@ h3{overflow: hidden;}
      card's width follows its photo's shape (--ratio, width / height, set
      on the card from the data file). Rows fill the page from left to
      right in list order, so nothing is cropped and no gaps are left.
-     On phones it's one photo per row. */
+     On phones it's one photo per row. A "wide" photo always gets a row
+     of its own. */
   .photoGrid{
     display: flex;
     flex-wrap: wrap;
@@ -168,6 +169,7 @@ h3{overflow: hidden;}
     margin-bottom: 1rem;}
   .photoCard{
     flex: 1 1 100%;
+    container-type: inline-size;
     margin: 0px;
     padding: 1rem;
     background-color: var(--main-color);}
@@ -180,7 +182,9 @@ h3{overflow: hidden;}
   .photoCard .sectionHeading{
     padding: 0px;
     padding-top: 1rem;
-    font-size: 1.5rem;}
+    font-size: 1.5rem;
+    /* Smaller in narrow cards, so long titles aren't cut off. */
+    font-size: min(1.5rem, 13cqi);}
   .photoCard .sectionElement{
     padding: 0px;
     padding-top: 0.25rem;
@@ -215,14 +219,17 @@ h3{overflow: hidden;}
   .seasons{
     grid-template-columns: 1fr 1fr 1fr;}
   footer{font-size: 1.25rem;}
-  /* Row height as a share of the page width: taller rows on tablets
-     (one landscape, or two portraits, per row), shorter on desktop. */
-  .photoGrid{--photoRow: calc(0.36 * min(100vw - 2rem, 1200px));}
+  /* Row height as a share of the page width, tuned so landscape and
+     portrait photos share rows instead of sitting alone. */
+  .photoGrid{--photoRow: calc(0.2 * min(100vw - 2rem, 1200px));}
   .photoCard{
     flex-grow: var(--ratio, 1.5);
     flex-basis: calc(var(--ratio, 1.5) * var(--photoRow));
     /* Stops a lone photo at the end from blowing up to full width. */
     max-width: calc(2.5 * var(--ratio, 1.5) * var(--photoRow));}
+  .photoCard.photoWide{
+    flex-basis: 100%;
+    max-width: none;}
 }
 
 @media all and (min-width: 860px){
@@ -256,5 +263,5 @@ h3{overflow: hidden;}
 
 @media all and (min-width: 960px){
   nav{font-size: 3rem;}
-  .photoGrid{--photoRow: calc(0.2 * min(100vw - 2rem, 1200px));}
+  .photoGrid{--photoRow: calc(0.17 * min(100vw - 2rem, 1200px));}
 }

@@ -95,6 +95,10 @@ content:
       - name: alt
         label: Description for screen readers
         type: string
+      - name: wide
+        label: Full width
+        type: boolean
+        description: Give it a row of its own across the page, like A Pale Journey.
       - name: width
         label: Width in pixels
         type: number
